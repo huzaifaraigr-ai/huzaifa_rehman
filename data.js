@@ -104,6 +104,7 @@ window.PORTFOLIO = {
      video: YouTube ka link, ya media/videos ke andar ki mp4 file.
      cover: khali ho to tasveer khud ban jati hai. */
   videos: [
+    { title: "Gameplay", video: "media/videos/gameplay-1.mp4", cover: "" },
     { sample: true, title: "Sample YouTube video", video: "https://www.youtube.com/watch?v=aqz-KE-bpKQ", cover: "" },
     { sample: true, title: "Sample mp4 video",     video: "media/videos/sample.mp4", cover: "" },
   ],
