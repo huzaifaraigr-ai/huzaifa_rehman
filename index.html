@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<!-- ===== SHARE PREVIEW (WhatsApp, Facebook, LinkedIn) =====
+     Ye 6 lines sirf ek dafa badalni hain:
+     Naam, GITHUB-USERNAME aur REPO-NAME ki jagah apna likho.
+     Tasveer: media/share.png (1200 x 630) -->
+<title>Huzaifa Rehman | Unity Game Developer</title>
+<meta name="description" content="Games, videos, screenshots and 3D models by Huzaifa Rehman.">
+<meta property="og:title" content="Huzaifa Rehman | Unity Game Developer">
+<meta property="og:description" content="Games, videos, screenshots and 3D models by Huzaifa Rehman.">
+<meta property="og:url" content="https://GITHUB-USERNAME.github.io/REPO-NAME/">
+<meta property="og:image" content="https://GITHUB-USERNAME.github.io/REPO-NAME/media/share.png">
+<!-- ===== Is ke neeche kuch badalne ki zaroorat nahi ===== -->
+
+<meta property="og:type" content="website">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffc928">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2317233b'/%3E%3Cpath d='M12 9l12 7-12 7z' fill='%23ffc928'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Lilita+One&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="brand" href="#home" id="brand"></a>
+  <nav id="nav" aria-label="Sections"></nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="home">
+    <div class="wrap hero-in">
+      <div class="hero-text">
+        <p class="role" id="role"></p>
+        <h1 id="name"></h1>
+        <p class="intro" id="intro"></p>
+        <div class="row" id="hero-cta"></div>
+      </div>
+      <div id="phone-slot"></div>
+    </div>
+  </section>
+  <div id="sections"></div>
+</main>
+
+<footer><p id="foot"></p></footer>
+
+<dialog id="detail" aria-labelledby="detail-title"></dialog>
+<dialog id="viewer" aria-label="Screenshot viewer"></dialog>
+
+<noscript><p class="fault">Please turn on JavaScript to see this portfolio.</p></noscript>
+<script>
+  // data.js mein typing ki ghalti ho to us ki line number yaad rakho
+  window.addEventListener("error", function (e) { if (e.message && !window.DATA_FAULT) window.DATA_FAULT = e; });
+</script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
