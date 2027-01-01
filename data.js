@@ -451,6 +451,8 @@ window.PORTFOLIO = {
     { title: "Tiger Makeover",  video: "media/videos/1.mp4", cover: "" },
     { title: "Makeup",          video: "media/videos/2.mp4",         cover: "" },
     { title: "Hair Treatment",  video: "media/videos/3.mp4", cover: "" },
+    { title: "Giraffe Makeover", video: "media/videos/4.mp4", cover: "" },
+    // NAYI VIDEO: upar wali line copy karo, is line ke upar paste karo, naam aur file/link badlo
   ],
 
 
