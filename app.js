@@ -175,6 +175,11 @@
       many && h("button", { class: "arrow next", type: "button", "aria-label": "Next", onclick: () => go(1) }, "›"));
   }
 
+  detail.addEventListener("load", (e) => {
+    const b = e.target.closest && e.target.closest(".strip button");
+    if (b && e.target.naturalWidth > e.target.naturalHeight) b.classList.add("wide");
+  }, true);
+
   /* ---------- Sections ---------- */
   function card(kind, item) {
     return h("li", {}, h("button", { class: "card", type: "button", onclick: () => openItem(kind, item) },
@@ -228,6 +233,10 @@
     const frames = pics.map((p, i) => h("span", { class: i ? "frame" : "frame on" }, img(p, "", true)));
     const phone = h("button", { class: "phone", type: "button", "aria-label": "Open " + star.title, onclick: () => openItem("games", star) },
       h("span", { class: "screen" }, frames), h("span", { class: "phone-tag" }, star.title));
+    /* Chaudi (landscape) game ho to phone bhi chaura ho jata hai */
+    const first = frames[0].querySelector("img");
+    const turn = () => phone.classList.toggle("wide", first.naturalWidth > first.naturalHeight);
+    first.complete ? turn() : first.addEventListener("load", turn);
     $("phone-slot").append(phone);
     if (frames.length > 1 && !calm) {
       let i = 0;
