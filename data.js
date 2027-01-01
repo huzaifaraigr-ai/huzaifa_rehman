@@ -291,6 +291,156 @@ window.PORTFOLIO = {
       video: "",
       links: [{ text: "Google Play", url: "https://play.google.com/store/apps/details?id=com.kidsfunmedia.fashiondressup.makeupgames" }],
     },
+    {
+      title: "Kitchen Bites: Cooking Games",
+      tagline: "On Google Play",
+      cover: "https://play-lh.googleusercontent.com/tMjAD3G-3h9QaNZ7w6wa5GWIcMVOS98B5-GJ06lDi6Aeeg7oe3Em2ZczzpzYqxnOAc8yVY4yVXwcmtwbK5phsTk=w1024",
+      images: [
+        "https://play-lh.googleusercontent.com/kbW9_hbth1EBHk3v-Es-poBT9u9ABq5HH81E8i-1F2m2EHecgCqo_DXAK4UiMxrrphVUrD3itIDc7VSet7QJVUQ=w1280",
+        "https://play-lh.googleusercontent.com/tjaUEgT0VJfdDZHAxRQ509xCbpNh-SRbhtCpaXA4P81YJNlepAkM5q8hXn23NGq3ySRRb1rz1fy0NQfUBc3g=w1280",
+        "https://play-lh.googleusercontent.com/hp9Tav0-hgEUunTbGyipdqSkA5QjInURH9e10Xk7MhgWzHuyz93fxD0n1oYFIHsesR_uZfpHxbddIfVuh_9YL7I=w1280",
+        "https://play-lh.googleusercontent.com/p3Wi1inyezzIrdeW-jC4R2IYbUdptP9xl_uFSWXN12amg5Wd2K0Vx-SrBmTdVBPfhHsXsbdpsVUaMs5vB-ob1tg=w1280",
+      ],
+      description: "Chop, mix, cook and bake, then serve the dishes to hungry customers.\n\nPublished by M/S Phone Games Studio.",
+      role: "",                                          // is game mein aap ka kaam
+      tools: "",
+      platform: "Android",
+      year: "",
+      video: "",
+      links: [{ text: "Google Play", url: "https://play.google.com/store/apps/details?id=com.mspgs.kitchen.crunch.bites.cooking.games" }],
+    },
+    {
+      title: "Food Grill - Sort Games",
+      tagline: "50K+ downloads on Google Play",
+      cover: "https://play-lh.googleusercontent.com/jMruR0y1VkA789YxiQKFXOSCe1Rhadvb_Vh-EFIv1FU_rQgI19fM-H6cUA2kPKE6pfzU4NDNF_sx8dQEj5j5GQ=w1024",
+      images: [
+        "https://play-lh.googleusercontent.com/B-harwXxuMU6Lkj1rVye-1LP-FjWghJCyPv1aOYRlxI7rRvqVbP2ke9Nmfs_XUvcy5Hp7KdQsDT93N3QumPAlQ=w1280",
+        "https://play-lh.googleusercontent.com/xOBVMVdqKRKU6DJHbLwkk6uR4S7DoCZzN4m-W-GPyzN4IPN_PQiE9c5zarhPiyeu3sPONA8SC39G-f_mK5QyftM=w1280",
+        "https://play-lh.googleusercontent.com/ZsGLUP_exV6IYNH9rBKWIPyiREwyMIHHRJ9uIXAy3o63zM2z5xki6TISqaI8-5QI2C3O25mLiyvhg8djQB81aw=w1280",
+        "https://play-lh.googleusercontent.com/_iPKmccreeSlQW-kKsvhcNHKv2mUaDP5dL-JiWaOYdrOsQBnHFCVGCRx8LKvCQxPLWAM2E11TQld0C-KiWg5oQ=w1280",
+        "https://play-lh.googleusercontent.com/Im7aLE6ymLkrSf8CcLUOpNeSnl2xVR_MMekRvIFiAXNyFpMFidzThTpr1TFTkBQTZrCEw2VGg8ELXcjxkTs9=w1280",
+      ],
+      description: "A sorting puzzle where you match food items and clear the grill to finish each level.\n\nPublished by M/S Phone Games Studio.",
+      role: "",                                          // is game mein aap ka kaam
+      tools: "",
+      platform: "Android",
+      year: "",
+      video: "",
+      links: [{ text: "Google Play", url: "https://play.google.com/store/apps/details?id=com.ma.food.grill.puzzle.sort.games" }],
+    },
+    {
+      title: "Beam Ramp Car Crash 2026",
+      tagline: "On Google Play",
+      cover: "https://play-lh.googleusercontent.com/z2AIRfcny60jgt-tCnaISdVXOZ5g26OleWnXFC6bU8owMxLytaOQSWLCZ0xOSRWHCrqfS-58ydxHmY3BoXkugA=w1024",
+      images: [
+        "https://play-lh.googleusercontent.com/y7zDVOOF--5FBp3MQ83Luh8kIEnNUfS1EMxrgKBtHMTa9Zf3EthGgvme529KSDpVQdXgHDluxNvGmoEYQu5WNQ=w1280",
+        "https://play-lh.googleusercontent.com/xJGxA9Fn0OIgJeSG4tI9KCxtNjq3b5UmM1qXFWu_DfhNu2pjZBP5pxi6_G8ycuTmBbXE9plHgbjwyBANEheVQC8=w1280",
+        "https://play-lh.googleusercontent.com/EoLJqxDY3eeS5uPhetQV2ROYWPKDplaLQS_PN70L6JaeU9oqKUpD8BxkpgAjTVwPJwggID-FQtQwwV-ER72f5w8=w1280",
+        "https://play-lh.googleusercontent.com/zI7LIqz0OWgzCU1hzri2Xgh-cXipF_cqBwLwLFdBR-sVDqRjTc19zqgQjwMBVSY4FMKQ0cHsLluHJbhcF36Rng=w1280",
+        "https://play-lh.googleusercontent.com/aMfBW91YZr6XIfLluzXvwDeo-SFAngTkEbexrmoZHr-WhuEhvCkPfnE5WbnCiGxpvLf0zULDegsxY1tchYjeeA=w1280",
+      ],
+      description: "A car crash simulator with giant ramps, obstacle tracks and destruction physics.\n\nPublished by kids fun hub.",
+      role: "",                                          // is game mein aap ka kaam
+      tools: "",
+      platform: "Android",
+      year: "",
+      video: "",
+      links: [{ text: "Google Play", url: "https://play.google.com/store/apps/details?id=com.kidsfunhub.beam_ramp_car_crash_2026" }],
+    },
+    {
+      title: "Ice Cream Stack-up Runner Game",
+      tagline: "1K+ downloads on Google Play",
+      cover: "https://play-lh.googleusercontent.com/OuiNUSbTPA9mcTAYY9YC79GRopvSbfpOq31tuOihgAnqbY6E9_X6A7kX_eWyjTY2P_-54Y4QqcFfzLDzo8GsCnk=w1024",
+      images: [
+        "https://play-lh.googleusercontent.com/jo_1u7HDZ7iPgkG1QXNJXG0vGdkYjbq-KaMGU7h1QbWTIuPRKge-Ngce5RLQJLTAiIp9z51uFTq8QysH-AycZGw=w1280",
+        "https://play-lh.googleusercontent.com/bLLxeL5r0TeDl-qeTtSo2IqJpRlUOzJ2xDzfg2aTOYdHHkETj2Rjumq00gN-OKoKCOJ3VXKPwqiqNNOJV7KA7Ro=w1280",
+        "https://play-lh.googleusercontent.com/ZQaj_cA4D7-3eByZBD83WO3RXP-KkvhH8_7U6vMh_CgOeQggCZu21DGBHq9qNIMXKgrhvr_hck8OTAF6BmBVAE4=w1280",
+        "https://play-lh.googleusercontent.com/TcqLI460mY2Jso0KggbxKKGG5Fg0tS8xHOz1am82v1gFHyqx3Sy6hxdxY-QPwXcvtL_-YQbXHCg4l3454NuB=w1280",
+        "https://play-lh.googleusercontent.com/4ctH0Z1D3XC_jZ8KZklMLeTwtr33wpKq0oOoxrqxJth9CaGfbnnvj0LKzIUX0_Q-7uCIAsyn6mEDXvagTl5LPg=w1280",
+      ],
+      description: "Run, collect scoops and toppings, and keep the ice cream stack tall past the obstacles.\n\nPublished by kids fun hub.",
+      role: "",                                          // is game mein aap ka kaam
+      tools: "",
+      platform: "Android",
+      year: "",
+      video: "",
+      links: [{ text: "Google Play", url: "https://play.google.com/store/apps/details?id=com.kidsfunhub.icecreamstackrunner" }],
+    },
+    {
+      title: "Coloring Book Kids Paint Game",
+      tagline: "On Google Play",
+      cover: "https://play-lh.googleusercontent.com/BDivhSCnrbYQC_MXI_4-ncPP6PHkH0WwIJLWzq9_SFEbCcKcYTDor7E5dNqadysX-t684ljfOQuBmlan-3qJ=w1024",
+      images: [
+        "https://play-lh.googleusercontent.com/Eb6n8CORYqjQomjEdq45UeULTxogrfsU3C19yhBCcUKhy0Pvot_iDMaPpYxk_OfCBTriPKhHDTxneh2fgsn1gA=w1280",
+        "https://play-lh.googleusercontent.com/WNLMfTrkWikcdj3trn0dD6DuwOVRKpI-Cflyzlw8lp8cNSetnROahysPR18tDLfDaPDXjcQuIHAu6GFQrXvVAw=w1280",
+        "https://play-lh.googleusercontent.com/-fG1mXlXhfgIEH1i2uBZsO1tkAcwOCRYniNZkRCUXCQgF4WgpCjuRttKRMgyTfaJoWNsxRICEKcjNUexytNd=w1280",
+        "https://play-lh.googleusercontent.com/TmBYZfOvYL25kdx8hHNgITs9BF6E53woeeQ1Mw1X4mKyEGxxm9-KQDLcKD25ehDxmruRK7b0_0XX0XhRWqKH=w1280",
+        "https://play-lh.googleusercontent.com/5PWbZ0xTs7DLqivoDlWpY4dLiiEw14hIE1oARaNNR0JW_-jO5n9zsnIvM1nRtF19cvW-n04lni9tQKDBpvkNTQc=w1280",
+      ],
+      description: "A colouring book with fruits, animals, birds and sea creatures to paint.\n\nPublished by kids fun hub.",
+      role: "",                                          // is game mein aap ka kaam
+      tools: "",
+      platform: "Android",
+      year: "",
+      video: "",
+      links: [{ text: "Google Play", url: "https://play.google.com/store/apps/details?id=com.kidsfunhub.kids.paint.game" }],
+    },
+    {
+      title: "DIY Joystick: ASMR Art Games",
+      tagline: "On Google Play",
+      cover: "https://play-lh.googleusercontent.com/pcsb/AEecphYdtr7pq5e5ZCHPlvdBDAgKuBk8cGakhSghwYctIHiUdrOkbcj-vOVFkWxxH7Z7nIty9kJG7QdK1FuFpgubzwS568Pac64=w1024",
+      images: [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZwQqki_ABhLyFGl46tZqCpmW7ahEKHA8JmQthETwRkXLk65oe7IoAlZIi3EC1POJgbPYpzwtOoP5FHPT8UR3uk4PmJB5M=w1280",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYvS_CZVbeFzrwStlKvQp9n-puv8bij8cMVFObE0tIjRYaxcQSpJnXZi9Q-wzvgJDg-CJjYhbafYu7UdeGbp-cd3-D_Z2A=w1280",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZSnN_qKa6PX__8oZsxLow3f2-KxqeLSBzpEgmhEHQZJd75i0I7_MiMGO8vuwFVNosY4XoSLEGUwbD9e9BFFLTHav9DYAY=w1280",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY4L70t0imQAjFr4Uf2kZ-0T95fxrknnfJYU1mrrOfRKjorRntf9BInFVD8d_OcOWDUMeThkL8y6tMswGlxL2VE73nyM1g=w1280",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZYJfxApGlTO_PluvcGX79_hmDqMWmxBfo79SpcK9ZwwDh8ww_DRWtl254XIGzVBBI8ZNIXJZhXiS1zO_5f3M_aSp6SgmM=w1280",
+      ],
+      description: "Build a custom gamepad with spray paint, stencils, marble dipping and stickers.\n\nPublished by Color Game Studio.",
+      role: "",                                          // is game mein aap ka kaam
+      tools: "",
+      platform: "Android",
+      year: "",
+      video: "",
+      links: [{ text: "Google Play", url: "https://play.google.com/store/apps/details?id=com.colorsmc.diyjoystickasmrart.games" }],
+    },
+    {
+      title: "Dress Up Battle: Left or Right",
+      tagline: "1K+ downloads on Google Play",
+      cover: "https://play-lh.googleusercontent.com/JvVhkvA3NKinK5Xe5h4ROqzum59i8lAB9qcTEbesKfM-Zq69_pR6Tkad8GXbXo4dGSmFnWXnYnls8XOMvMIi=w1024",
+      images: [
+        "https://play-lh.googleusercontent.com/TsdNCOohMaVyufTx7m5jnvV4b6ALJBwovPa8Bgdyk6GRhDT4M8YiPvO5W8NRUr159yl_Mp4WVGOE5I95OnIlk34=w1280",
+        "https://play-lh.googleusercontent.com/fd7Ggo_qKyUvXNCT931mW7H8gVij5NAXIo4gorW3RE6rYH6nsatW3pe9Y-q61bKpZdOroI4u7uShf5qB35soIlc=w1280",
+        "https://play-lh.googleusercontent.com/W04dtgCcs6Y5kVY3N94zRAfD10CEW-_oAoHbfItsWbKyFjb_7O0VkBEe2gcnNJo5FEvYA3SJslLzSAlo4hvprA=w1280",
+        "https://play-lh.googleusercontent.com/jiY95eikhHp9MlNiVBoWzm2UP25L_K1pP3rwUJJjKcNV5LpfnzCiPxXbaSs1TcSP5p7H7xhp7hLKfcvoGNI0k6k=w1280",
+      ],
+      description: "Pick left or right to build an outfit and win the fashion battle.\n\nPublished by Color Game Studio.",
+      role: "",                                          // is game mein aap ka kaam
+      tools: "",
+      platform: "Android",
+      year: "",
+      video: "",
+      links: [{ text: "Google Play", url: "https://play.google.com/store/apps/details?id=com.color.dressupbattle.leftright.games" }],
+    },
+    {
+      title: "ASMR Skincare: Glow Makeover",
+      tagline: "5K+ downloads on Google Play",
+      cover: "https://play-lh.googleusercontent.com/vZLVVwGoVbilgBd_xhTSZoKQcgsu-7c6ZRUT1iUmlK4pc6GEYr1RtyxJPrP9GGtrsmwiCEm4hoCjOgQhSnwSCp4=w1024",
+      images: [
+        "https://play-lh.googleusercontent.com/bX17Q9CUhqxnQaQdr4YPueQz-zkB8Ewdy21gu_foRFtOOsm0-gKhw-Wgac9Cs9BV-Rc4-A83I4shrJzwtu-Y=w1280",
+        "https://play-lh.googleusercontent.com/plYDmspYnwCQKcAjbwddWPAGMZx-oF1ZOdcb_mn5F7BZm8fhJ1HleC_1C4dcFrk17gQDKwcf7yFwB0b9-ozN=w1280",
+        "https://play-lh.googleusercontent.com/c1AAu0rOeLSCFbvV5AoH0Oxs8QxIwK9nyjGBxJI-ZWRNuPKpLlLpPas98DzIh-i1HanHSlOeeQFo6atqFRh0sxQ=w1280",
+        "https://play-lh.googleusercontent.com/taCxaydfSEcob5RMpgKJ6jc7AxFvVhyFMVxpUASXDdIMy627b8Osh66gGOrmCuHDsciZmYSt3MdbdZZpROdbUm4=w1280",
+        "https://play-lh.googleusercontent.com/EBUiX_FziDVBH30NBzBxYoWeY8p1ShMfFrSHgjuD5nsR1ma3VEctea-SX5gs89Vg7TNZ2kCPYxFRx1Sc8YYH=w1280",
+      ],
+      description: "Relaxing skincare steps, from cleansing to face masks, that end in a glowing makeover.\n\nPublished by Color Game Studio.",
+      role: "",                                          // is game mein aap ka kaam
+      tools: "",
+      platform: "Android",
+      year: "",
+      video: "",
+      links: [{ text: "Google Play", url: "https://play.google.com/store/apps/details?id=com.colorgames.asmrskincare.makeovergames" }],
+    },
   ],
 
 
@@ -298,20 +448,16 @@ window.PORTFOLIO = {
      video: YouTube ka link, ya media/videos ke andar ki mp4 file.
      cover: khali ho to tasveer khud ban jati hai. */
   videos: [
-    { title: "Gameplay", video: "media/videos/gameplay-1.mp4", cover: "" },
-    { sample: true, title: "Sample YouTube video", video: "https://www.youtube.com/watch?v=aqz-KE-bpKQ", cover: "" },
-    { sample: true, title: "Sample mp4 video",     video: "media/videos/sample.mp4", cover: "" },
+    { title: "Tiger Makeover",  video: "media/videos/1.mp4", cover: "" },
+    { title: "Makeup",          video: "media/videos/2.mp4",         cover: "" },
+    { title: "Hair Treatment",  video: "media/videos/3.mp4", cover: "" },
   ],
 
 
   /* ---------- 5. SCREENSHOTS ----------
      Khari aur chaudi dono tasveerein chalti hain. */
   screenshots: [
-    { sample: true, image: "media/screenshots/sample-1.svg", caption: "Sample screenshot 1" },
-    { sample: true, image: "media/screenshots/sample-2.svg", caption: "Sample screenshot 2" },
-    { sample: true, image: "media/screenshots/sample-3.svg", caption: "Sample screenshot 3" },
-    { sample: true, image: "media/screenshots/sample-4.svg", caption: "Sample screenshot 4" },
-    { sample: true, image: "media/screenshots/sample-5.svg", caption: "Sample screenshot 5" },
+    // { image: "media/screenshots/shot1.jpg", caption: "Level 1" },
   ],
 
 
@@ -319,32 +465,7 @@ window.PORTFOLIO = {
      sketchfab: Sketchfab ka link do to model ghuma kar dekha ja sakta hai.
      links: mod ho to yahan download ka link do. */
   models: [
-    {
-      sample: true,
-      title: "Sample Model One",
-      tagline: "Character, prop or environment",
-      cover: "media/models/sample-1.svg",
-      images: ["media/models/sample-1.svg"],
-      description: "SAMPLE TEXT: describe the model here.",
-      role: "Modeling, texturing",
-      tools: "Blender",
-      video: "",
-      sketchfab: "",                 // "https://sketchfab.com/3d-models/naam-abc123..."
-      links: [],
-    },
-    {
-      sample: true,
-      title: "Sample Model Two",
-      tagline: "Add a turntable video or a Sketchfab link",
-      cover: "media/models/sample-2.svg",
-      images: ["media/models/sample-2.svg"],
-      description: "SAMPLE TEXT: describe the model here.",
-      role: "Modeling, texturing",
-      tools: "Blender",
-      video: "",
-      sketchfab: "",
-      links: [],
-    },
+    // { title: "Model ka naam", tagline: "", cover: "media/models/model1.jpg", images: ["media/models/model1.jpg"], description: "", links: [] },
   ],
 
 };
